@@ -35,3 +35,10 @@ Removed from the schedule (not free, or wrong era):
 | dawn-raid/dr_headline_1981.jpg | 1981 newspaper clipping, publisher copyright |
 | jt/jt_reward.jpg | NLB (Singapore newspaper archive) watermark |
 | dawn-raid/dr_lse_trading_floor.jpg | Source unrecorded; appears to be the 1955 old trading hall, not the 1981 floor (new building from 1973) |
+
+## Credited news clippings (owner decision 2026-12-01: use newspaper cuttings with the outlet and date credited in the post; watermarks kept)
+
+| File | Source | Credit line in post |
+|---|---|---|
+| dec2026/dec01_nst_front_2001-04-05.jpg | New Straits Times front page, Thursday 5 April 2001 ("Mona Fandey to hang"), as reproduced in NST175 article https://www.nst.com.my/news/nation/2020/07/610905/nst175-gruesome-tale-mona-fandey | Sumber: New Straits Times, 5 April 2001 |
+| dec2026/dec01_nst_raub_search_1993-07-22.jpg | NST photo, police searching the murder site at Kampung Lata Jarum, Hulu Dong, Raub, 22 July 1993 (same NST175 article; NST watermark kept) | Foto: New Straits Times, 22 Julai 1993 |
